@@ -1,0 +1,1 @@
+${template0 a b}${scroll 10 2 Hello scrolling world}${combine ${time %H} ${time %M}}

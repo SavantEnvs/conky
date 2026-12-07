@@ -1,0 +1,6 @@
+line one
+line two ${color red}red${color}
+
+word1 word2  word3
+${tail /dev/null 1}
+last line without newline

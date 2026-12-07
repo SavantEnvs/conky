@@ -1,0 +1,13 @@
+From alice@example.com Mon Jan  1 00:00:00 2024
+From: Alice Example <alice@example.com>
+Subject: hello world
+
+body text
+
+From bob@example.com Tue Jan  2 00:00:00 2024
+From: "Bob" <bob@example.com>
+Subject: =?utf-8?q?re=3A_hi?=
+Status: R
+
+>From quoted
+body

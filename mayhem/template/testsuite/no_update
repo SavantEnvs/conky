@@ -1,0 +1,1 @@
+${eval ${no_update ${color red}X${no_update ${color green}Y}}}${goto 20}${offset 3}${voffset 2}${hr 2}${alignr}x

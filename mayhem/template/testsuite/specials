@@ -1,0 +1,1 @@
+${execbar 0 echo 5}${execgraph echo 3}${cpubar cpu0 5,20}${membar}${color0}${font Mono:size=8}${lua_bar foo}${tab 10 20}

@@ -1,0 +1,1 @@
+${color red}hi ${if_match 1>0}yes${else}no${endif} ${no_update ${color blue}x}

@@ -1,0 +1,1 @@
+${upper hello}${lower WORLD}${format_time 3700 "\hh \mm"}${to_bytes 1k}${blink x}${nodename}${sysname}${kernel}${machine}
